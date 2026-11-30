@@ -11,6 +11,8 @@ RUN npm install -g corepack@${COREPACK_VERSION} && corepack enable
 
 # Copy dependency manifests first for better layer caching
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+# postinstall runs scripts/generate-licenses.mjs, so the script must be present for pnpm install
+COPY scripts ./scripts
 
 RUN corepack install
 

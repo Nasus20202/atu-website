@@ -1,5 +1,6 @@
 <script lang="ts">
   import { Building2, MapPin, Phone, Mail } from '@lucide/svelte';
+  import CopyrightNotice from '#lib/components/ui/CopyrightNotice.svelte';
 
   const items = [
     {
@@ -73,9 +74,9 @@
         {/each}
       </div>
 
-      <p class="text-center text-text-muted text-sm mt-6">
-        ATU Nieruchomości &copy; {new Date().getFullYear()}
-      </p>
+      <div class="text-center text-sm mt-6">
+        <CopyrightNotice />
+      </div>
     </div>
   </div>
 </section>

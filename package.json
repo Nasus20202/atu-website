@@ -10,6 +10,9 @@
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",
+		"postinstall": "node scripts/generate-licenses.mjs",
+		"prebuild": "node scripts/generate-licenses.mjs",
+		"licenses:generate": "node scripts/generate-licenses.mjs",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
