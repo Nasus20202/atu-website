@@ -6,7 +6,7 @@ WORKDIR /app
 # Enable corepack and install pnpm version from package.json "packageManager" field
 # Node 26 images no longer bundle corepack, so install it from npm first
 # renovate: datasource=npm depName=corepack
-ARG COREPACK_VERSION=0.36.0
+ARG COREPACK_VERSION=0.37.0
 RUN npm install -g corepack@${COREPACK_VERSION} && corepack enable
 
 # Copy dependency manifests first for better layer caching
