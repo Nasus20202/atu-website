@@ -28,7 +28,7 @@
 		"@fontsource/raleway": "5.3.1",
 		"@lucide/svelte": "1.94.0",
 		"@playwright/test": "1.66.1",
-		"@sveltejs/adapter-static": "4.0.1",
+		"@sveltejs/adapter-static": "4.0.2",
 		"@sveltejs/kit": "3.5.3",
 		"@sveltejs/vite-plugin-svelte": "7.4.0",
 		"@tailwindcss/vite": "4.3.5",
