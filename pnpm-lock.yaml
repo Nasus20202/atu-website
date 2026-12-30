@@ -189,11 +189,11 @@ importers:
         specifier: 10.0.1
         version: 10.0.1(eslint@10.17.0(jiti@2.7.0))
       '@fontsource/inter':
-        specifier: 6.0.0
-        version: 6.0.0
+        specifier: 6.0.1
+        version: 6.0.1
       '@fontsource/raleway':
-        specifier: 6.0.0
-        version: 6.0.0
+        specifier: 6.0.1
+        version: 6.0.1
       '@lucide/svelte':
         specifier: 1.96.0
         version: 1.96.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))
@@ -361,11 +361,11 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@fontsource/inter@6.0.0':
-    resolution: {integrity: sha512-Czbu4oqh7nsu/uczFIfuTZue8ErqDNBOeIAb88RxiXkmVIEI2SHxWH/aIMO0XXqKx8FNDvLBAoA6pEgJjMILDw==}
+  '@fontsource/inter@6.0.1':
+    resolution: {integrity: sha512-OEfXjNhEHDwkhyLHPWjk3ru0vV65JPP8eL5ga9n28bENQk7YPkkSOzcHwOkuFECruvrKhT1j0a7ezGOVhdIGwg==}
 
-  '@fontsource/raleway@6.0.0':
-    resolution: {integrity: sha512-FfSBeKLsM6rrAx5VC4TVl3OmrQlW2skPVkcrFFxaPbEQLlGrzoVT18W3mUcxWO+85iTTvHORqTQUEVVIA2Kd1w==}
+  '@fontsource/raleway@6.0.1':
+    resolution: {integrity: sha512-MBWY7irkQSYoeTfQUMRkbOE5f9Z20w/99kIYJPrZNJ/1k5V7o1UUCxMHGyiGQ5LusNlXudzfnYu3IrTVM51O6g==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -1920,9 +1920,9 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@fontsource/inter@6.0.0': {}
+  '@fontsource/inter@6.0.1': {}
 
-  '@fontsource/raleway@6.0.0': {}
+  '@fontsource/raleway@6.0.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
